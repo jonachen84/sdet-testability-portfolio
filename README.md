@@ -10,5 +10,9 @@ architecture:
 ## Quick start
 ```bash
 npm install
+npm run test:unit
 npm run test:component
+npm run test:contract
+npm run test:e2e
+
 ```
