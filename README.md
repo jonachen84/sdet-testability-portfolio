@@ -1,6 +1,7 @@
 # SDET Testability Portfolio (TypeScript)
 
-A small **order-processing service** designed to demonstrate **SDET-level engineering**:
+A small **order-processing service** designed to demonstrate **SDET skillset** and **architecture decisions**:
+architecture:
 - Test pyramid (unit/component/contract, minimal E2E)
 - Deterministic test boundaries (fake payment provider)
 - Idempotent payment endpoint
