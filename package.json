@@ -1,0 +1,20 @@
+{
+  "name": "sdet-testability-portfolio",
+  "private": true,
+  "workspaces": [
+    "service",
+    "test-support"
+  ],
+  "scripts": {
+    "test:unit": "vitest run service/tests/unit test-support/tests/unit",
+    "test:component": "vitest run tests/component",
+    "test:contract": "vitest run tests/contract",
+    "test:e2e": "vitest run tests/e2e",
+    "test:all": "npm run test:unit && npm run test:contract && npm run test:component && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

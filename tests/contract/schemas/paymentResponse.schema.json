@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.test/contracts/payment-response.schema.json",
+  "title": "PaymentProviderChargeResponse",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status"],
+  "properties": {
+    "status": { "type": "string", "enum": ["APPROVED", "DECLINED"] },
+    "transactionId": { "type": "string", "minLength": 1 },
+    "reason": { "type": "string", "minLength": 1 }
+  },
+  "oneOf": [
+    {
+      "properties": { "status": { "const": "APPROVED" } },
+      "required": ["status", "transactionId"],
+      "not": { "required": ["reason"] }
+    },
+    {
+      "properties": { "status": { "const": "DECLINED" } },
+      "required": ["status", "reason"],
+      "not": { "required": ["transactionId"] }
+    }
+  ]
+}

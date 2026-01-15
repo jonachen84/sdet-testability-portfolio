@@ -1,0 +1,13 @@
+# SDET Testability Portfolio (TypeScript)
+
+A small **order-processing service** designed to demonstrate **SDET-level engineering**:
+- Test pyramid (unit/component/contract, minimal E2E)
+- Deterministic test boundaries (fake payment provider)
+- Idempotent payment endpoint
+- CI-friendly structure
+
+## Quick start
+```bash
+npm install
+npm run test:component
+```
