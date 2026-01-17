@@ -12,14 +12,20 @@
   },
   "oneOf": [
     {
-      "properties": { "status": { "const": "APPROVED" } },
-      "required": ["status", "transactionId"],
-      "not": { "required": ["reason"] }
+      "properties": {
+        "status": { "const": "APPROVED" },
+        "transactionId": { "type": "string", "minLength": 1 },
+        "reason": false
+      },
+      "required": ["status", "transactionId"]
     },
     {
-      "properties": { "status": { "const": "DECLINED" } },
-      "required": ["status", "reason"],
-      "not": { "required": ["transactionId"] }
+      "properties": {
+        "status": { "const": "DECLINED" },
+        "transactionId": false,
+        "reason": { "type": "string", "minLength": 1 }
+      },
+      "required": ["status", "reason"]
     }
   ]
 }

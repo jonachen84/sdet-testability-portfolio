@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import Ajv from "ajv";
+import Ajv from "ajv/dist/2020";
 import schema from "./schemas/paymentResponse.schema.json";
 
 const ajv = new Ajv({ allErrors: true, strict: true });

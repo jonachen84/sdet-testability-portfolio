@@ -14,5 +14,6 @@ npm run test:unit
 npm run test:component
 npm run test:contract
 npm run test:e2e
+npm run ci:local #Reproduce CI locally
 
 ```
